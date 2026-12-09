@@ -15,8 +15,9 @@ Reviewed the assignment document and prepared the daily reporting repository. Te
 - Created this GitHub repository for daily reports
 
 **Blocker**
-- Sign-in at resto.kharchify.in fails with "Email or password is incorrect". The credentials in the document appear to be outdated.
-- Earlier attempt showed "Storage is unavailable" (server issue, now resolved)
+- resto.kharchify.in has expired, so the login in the document no longer works.
+- Team lead confirmed the new site: https://pos.finetray.com
+- Tried the document login on the new site. Result: "Email or password is incorrect". Waiting for the new login.
 
 **Status**
 | Pass | Fail | Blocked | Not run |
@@ -24,7 +25,7 @@ Reviewed the assignment document and prepared the daily reporting repository. Te
 | 0 | 0 | All | 89 frontend + 12 API load |
 
 **Request to Team Lead**
-Please share the updated login and the safe test restaurant details.
+Please share the new login for pos.finetray.com and the safe test restaurant details.
 
 **Plan for Day 2**
 Start Frontend QA cases once access is confirmed.
