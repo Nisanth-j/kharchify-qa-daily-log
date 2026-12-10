@@ -27,5 +27,33 @@ Reviewed the assignment document and prepared the daily reporting repository. Te
 **Request to Team Lead**
 Please share the new login for pos.finetray.com and the safe test restaurant details.
 
-**Plan for Day 2**
-Start Frontend QA cases once access is confirmed.
+---
+
+## Day 2 - 09 Dec 2026
+
+**Summary**
+
+Testing has not started yet. Still waiting for the new login for pos.finetray.com.
+
+**Completed**
+
+- Followed up with the team lead on the login
+- Read Section 3 (commission and salary rules D01 to D08) and Section 4 (accounts, phones and test data) of the assignment document
+
+**Blocker**
+
+- No valid login yet for https://pos.finetray.com
+
+**Status**
+
+| Pass | Fail | Blocked | Not run |
+| --- | --- | --- | --- |
+| 0 | 0 | All | 89 frontend + 12 API load |
+
+**Request to Team Lead**
+
+Please share the login and the safe test restaurant details.
+
+**Plan for Day 3**
+
+Start Frontend QA cases as soon as the login is received.
