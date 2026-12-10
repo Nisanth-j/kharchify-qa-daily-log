@@ -1,6 +1,6 @@
 # Kharchify QA - Daily Report
 
-**Tester:** Nisanth J
+**Tester:** Nisanth J T
 **Project:** Kharchify Frontend QA and API Load Testing
 
 ---
